@@ -1,0 +1,14 @@
+Scheduled appointment records:
+Harvey,403-233-3944,1,Saturday,09
+Sara,403-233-3945,4,Saturday,10
+Jenny,403-867-5309,2,Saturday,12
+
+
+Client Name         Phone          Day       Start     End       Type                
+Harvey              403-233-3944   Saturday  09:00  -  10:00     Mens Cut
+                                   Saturday  10:00  -  11:00     Available
+                                   Saturday  11:00  -  12:00     Available
+Jenny               403-867-5309   Saturday  12:00  -  13:00     Ladies Cut
+                                   Saturday  13:00  -  14:00     Available
+                                   Saturday  14:00  -  15:00     Available
+                                   Saturday  15:00  -  16:00     Available

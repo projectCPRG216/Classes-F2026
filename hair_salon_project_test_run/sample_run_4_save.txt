@@ -1,0 +1,80 @@
+Starting the Appointment Manager System
+Weekly calendar created
+Would you like to load previously scheduled appointments from a file (Y/N)? n
+
+======================================
+    Hair Salon Appointment Manager
+======================================
+ 1) Schedule an appointment
+ 2) Find appointment by name
+ 3) Print calendar for a specific day
+ 4) Cancel an appointment
+ 5) Change an appointment
+ 6) Calculate total fees for a day
+ 7) Calculate total weekly fees
+ 9) Exit the system
+Enter your selection: 1
+
+** Schedule an appointment **
+What day: monday
+Enter start hour (24 hour clock): 13
+Client Name: Maria
+Client Phone: 403-700-7000
+Appointment types
+1: Mens Cut $40, 2: Ladies Cut $60, 3: Mens Colouring $40, 4: Ladies Colouring $80
+Type of Appointment: 2
+OK, Maria's appointment is scheduled!
+
+======================================
+    Hair Salon Appointment Manager
+======================================
+ 1) Schedule an appointment
+ 2) Find appointment by name
+ 3) Print calendar for a specific day
+ 4) Cancel an appointment
+ 5) Change an appointment
+ 6) Calculate total fees for a day
+ 7) Calculate total weekly fees
+ 9) Exit the system
+Enter your selection: 2
+
+** Find appointment by name **
+Enter Client Name: ma
+Appointments for ma
+
+Client Name         Phone          Day       Start     End       Type                
+-------------------------------------------------------------------------------------
+Maria               403-700-7000   Monday    13:00  -  14:00     Ladies Cut
+
+======================================
+    Hair Salon Appointment Manager
+======================================
+ 1) Schedule an appointment
+ 2) Find appointment by name
+ 3) Print calendar for a specific day
+ 4) Cancel an appointment
+ 5) Change an appointment
+ 6) Calculate total fees for a day
+ 7) Calculate total weekly fees
+ 9) Exit the system
+Enter your selection: 7
+Total weekly fees is $60
+
+======================================
+    Hair Salon Appointment Manager
+======================================
+ 1) Schedule an appointment
+ 2) Find appointment by name
+ 3) Print calendar for a specific day
+ 4) Cancel an appointment
+ 5) Change an appointment
+ 6) Calculate total fees for a day
+ 7) Calculate total weekly fees
+ 9) Exit the system
+Enter your selection: 9
+
+** Exit the system **
+Would you like to save all scheduled appointments to a file (Y/N)? y
+Enter appointment filename: appointments4.csv
+1 scheduled appointments have been successfully saved
+Good Bye!
