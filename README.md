@@ -1,4 +1,4 @@
-# Hair Salon Appointment Management System
+# Hair Salon Appointment Manger System
 
 ## Project Overview
 
